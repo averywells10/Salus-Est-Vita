@@ -7,7 +7,7 @@ Salus est Vita is a free website for tracking workouts and food in one place. Us
 **Live site:** https://averywells10.github.io/Salus-Est-Vita/
 
 ## How to use site
-- The site has 2 tabs: Mars (train) and Ceres (noursih)
+- The site has 2 tabs: Mars (train) and Ceres (nourish)
 - Each tab controls the log for exercise and diet
 - Log in and navigate the tabs to explore the different options, exercises, and recipes the app has to offer!
 
