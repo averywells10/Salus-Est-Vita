@@ -37,10 +37,9 @@ Salus est Vita is a free website for tracking workouts and food in one place. Us
 | `script.js` | Phone menu and page behavior |
 | `supabase.js| Backend for logins and database |
 
-## Team
+## About us
 
-- Avery Wells
-- Maya Argov
+- Avery Wells & Maya Argov are two Computer Science 4 students at Lake Travis High School who were inspired by the daily struggle of expensive workout and diet apps to create their own combined free version. Salus est Vita is their year long project that is the embodiment of everything they learned in Computer Science throughout high school.
 
 ## Disclaimer
 
