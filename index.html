@@ -43,8 +43,12 @@
                 <span class="motto">Salus est Vita</span>
                 <!-- The motto. CSS hides it on phones to save space. -->
 
+                <a href="about.html" class="header-link">About</a>
                 <nav class="nav-links"><a href="login.html">Log In</a></nav>
-                <!-- The login button. script.js changes it to "Log Out" when someone is logged in. -->
+                <button type="button" class="profile-button" id="profile-button" aria-label="Open your profile">
+                    <span id="profile-initials">?</span>
+                </button>
+                <!-- PROFILE ICON: script.js opens the profile panel when this is clicked. -->
             </div>
         </div>
 
@@ -66,6 +70,13 @@
             <!-- Neither tab has "active" on the home page, because you're not in either tool yet. -->
         </nav>
     </header>
+
+        <!-- ===== ABOUT + HOW TO: short links to about.html ===== -->
+        <section class="card">
+            <h2>New here?</h2>
+            <p>WRITE: One sentence about Salus.</p>
+            <a href="about.html#about">About us</a> · <a href="about.html#how-to">How to use Salus</a>
+        </section>
 
     <main class="container">
         <!-- MAIN: the page's content. "container" keeps it centered with a max width. -->
@@ -109,6 +120,7 @@
 
     <!-- ===== FOOTER: bottom of every page ===== -->
     <footer class="site-footer">
+        <p><a href="about.html#about">About us</a> · <a href="about.html#how-to">How to use</a></p>
         <p>&copy; 2026 Salus est Vita · Not medical advice</p>
         <!-- &copy; shows the © symbol. The health disclaimer is on every page. -->
     </footer>

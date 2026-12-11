@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Salus est Vita</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-top">
+            <a href="index.html" class="logo">SALUS</a>
+            <div class="header-right">
+                <span class="motto">Salus est Vita</span>
+                <a href="about.html" class="header-link" aria-current="page">About</a>
+                <nav class="nav-links"><a href="login.html">Log In</a></nav>
+                <button type="button" class="profile-button" id="profile-button" aria-label="Open your profile">
+                    <span id="profile-initials">?</span>
+                </button>
+                <!-- PROFILE ICON: script.js opens the profile panel when this is clicked. -->
+            </div>
+        </div>
+        <nav class="tool-tabs" aria-label="Tools">
+            <a href="workouts.html" class="tool-tab">
+                <span class="tool-name">MARS</span>
+                <span class="tool-sub">Train</span>
+            </a>
+            <a href="food.html" class="tool-tab">
+                <span class="tool-name">CERES</span>
+                <span class="tool-sub">Nourish</span>
+            </a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <!-- ===== ABOUT US =====
+             id="about" lets links jump here with about.html#about -->
+        <section id="about" class="card">
+            <h1>About Us</h1>
+            <p>NEED TO FILL IN</p>
+
+            <h2>Our Mission</h2>
+            <p>NEED TO FILL IN</p>
+
+            <h2>The Team</h2>
+            <p>Avery Wells</p>
+            <p>Maya Argov</p>
+        </section>
+
+        <!-- ===== INSTRUCTIONS =====
+             id="how-to" lets links jump here with about.html#how-to -->
+        <section id="how-to" class="card">
+            <h1>How to Use Salus</h1>
+
+            <!-- <ol> = numbered list. Add or remove <li> steps as needed. -->
+            <ol>
+                <li>NEED TO FILL IN</li>
+            </ol>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p><a href="about.html#about">About us</a> · <a href="about.html#how-to">How to use</a></p>
+        <p>&copy; 2026 Salus est Vita · Not medical advice</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
